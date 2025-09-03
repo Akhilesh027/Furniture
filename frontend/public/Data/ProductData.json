@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Montreal Black Boucle Effect Curved Lounge Chair With Swivel",
+    "sku": "2406957",
+    "stock": "In stock",
+    "quantity": 0,
+    "image": "p1.webp",
+    "color": "Black",
+    "price":"300"
+  },
+  {
+    "id": 2,
+    "name": "Montreal Ivory Boucle Effect Curved Lounge Chair With Swivel",
+    "sku": "2406936",
+    "stock": "In stock",
+    "quantity": 0,
+    "image": "p2.webp",
+    "color": "Ivory",
+    "price":"300"
+  }
+]

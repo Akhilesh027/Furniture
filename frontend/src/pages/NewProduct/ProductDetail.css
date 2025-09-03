@@ -1,0 +1,178 @@
+.product-page {
+  display: flex;
+  max-width: 1200px;
+  margin: 200px;
+  padding: 0 20px;
+  gap: 40px;
+}
+.product-page .sign-in-btn{
+  margin-top: 10px;
+}
+.product-image {
+  position: relative;
+  flex: 1;
+}
+
+.product-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.15);
+  border: none;
+  font-size: 24px;
+  color: #000;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}
+
+.product-details {
+  flex: 1;
+}
+
+.product-details h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.product-details p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.action {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #000;
+}
+
+.action a {
+  text-decoration: underline;
+  color: #000;
+  font-weight: bold;
+}
+
+.description-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.product-text {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.spec-table {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  border-collapse: collapse;
+  border: 1px solid #eee;
+}
+
+.row {
+  display: contents;
+}
+
+.label, .value {
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+  background-color: #f9f9f9;
+}
+
+.label {
+  font-weight: bold;
+  background-color: #f0f0f0;
+}
+
+.value {
+  background-color: white;
+}
+@media (max-width: 768px) {
+  .product-page {
+    margin: 60px auto;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .product-details h1,
+  .title {
+    font-size: 22px;
+  }
+
+  .product-details p,
+  .product-text {
+    font-size: 14px;
+  }
+
+  .nav {
+    font-size: 20px;
+  }
+
+  .spec-table {
+    grid-template-columns: 1fr 1.5fr;
+  }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 480px) {
+  .product-page {
+    margin: 200px auto;
+    padding: 0 10px;
+  }
+
+  .product-details h1,
+  .title {
+    font-size: 20px;
+  }
+
+  .product-details p,
+  .product-text {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .spec-table {
+    grid-template-columns: 1fr;
+  }
+
+  .label,
+  .value {
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+
+  .nav {
+    font-size: 18px;
+    padding: 6px;
+  }
+}
